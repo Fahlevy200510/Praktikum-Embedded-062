@@ -1,0 +1,9 @@
+# Konfigurasi VS Code & PlatformIO
+.vscode/
+.pio/
+*.bin
+*.elf
+
+# File sementara sistem operasi
+.DS_Store
+Thumbs.db
